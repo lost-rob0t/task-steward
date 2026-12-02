@@ -1,11 +1,11 @@
 version: 1
 observed_by: task-steward-github
-observed_at: '2026-12-01T16:33:50+00:00'
+observed_at: '2026-12-02T14:05:14+00:00'
 projects:
 - project: chatgpt-books-book1
   repo: lost-rob0t/chatgpt-books
   snapshot: fresh
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work:
   - ref: issue-5
     kind: issue
@@ -530,12 +530,12 @@ projects:
 - project: hackmode
   repo: nsaspy/hackmode
   snapshot: unavailable
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work: []
 - project: hourly-auto-dig
   repo: lost-rob0t/starintel-gpt-auto-dig
   snapshot: partial
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work:
   - ref: issue-2111
     kind: issue
@@ -3112,7 +3112,7 @@ projects:
 - project: local-recall
   repo: lost-rob0t/local-recall
   snapshot: fresh
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work:
   - ref: issue-35
     kind: issue
@@ -3147,27 +3147,27 @@ projects:
 - project: prolog-rlm
   repo: nsaspy/prolog-rlm
   snapshot: unavailable
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work: []
 - project: skills
   repo: nsaspy/skills
   snapshot: unavailable
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work: []
 - project: starintel-discord-reports
   repo: lost-rob0t/starintel-discord-reporting
   snapshot: unavailable
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work: []
 - project: starintel-infra
   repo: starintel-labs/starintel-infra
   snapshot: unavailable
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work: []
 - project: starintel-server
   repo: lost-rob0t/starintel-server
   snapshot: fresh
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work:
   - ref: issue-9
     kind: issue
@@ -5715,13 +5715,173 @@ projects:
 - project: symbolics
   repo: nsaspy/a0-symbolics
   snapshot: unavailable
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work: []
 - project: zara
   repo: lost-rob0t/zara
   snapshot: partial
-  observed_at: '2026-12-01T16:33:50+00:00'
+  observed_at: '2026-12-02T14:05:14+00:00'
   work:
+  - ref: issue-968
+    kind: issue
+    number: 968
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T15:04:51Z'
+    source: github-issue:lost-rob0t/zara#968
+  - ref: issue-969
+    kind: issue
+    number: 969
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T15:05:02Z'
+    source: github-issue:lost-rob0t/zara#969
+  - ref: issue-970
+    kind: issue
+    number: 970
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:00:04Z'
+    source: github-issue:lost-rob0t/zara#970
+  - ref: issue-973
+    kind: issue
+    number: 973
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:08:43Z'
+    source: github-issue:lost-rob0t/zara#973
+  - ref: issue-974
+    kind: issue
+    number: 974
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T07:04:26Z'
+    source: github-issue:lost-rob0t/zara#974
+  - ref: issue-975
+    kind: issue
+    number: 975
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:10:55Z'
+    source: github-issue:lost-rob0t/zara#975
+  - ref: issue-979
+    kind: issue
+    number: 979
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:22:02Z'
+    source: github-issue:lost-rob0t/zara#979
+  - ref: issue-980
+    kind: issue
+    number: 980
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:24:26Z'
+    source: github-issue:lost-rob0t/zara#980
+  - ref: issue-981
+    kind: issue
+    number: 981
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:25:46Z'
+    source: github-issue:lost-rob0t/zara#981
+  - ref: issue-984
+    kind: issue
+    number: 984
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:31:59Z'
+    source: github-issue:lost-rob0t/zara#984
+  - ref: issue-985
+    kind: issue
+    number: 985
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T07:12:05Z'
+    source: github-issue:lost-rob0t/zara#985
+  - ref: issue-986
+    kind: issue
+    number: 986
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-20T21:43:28Z'
+    source: github-issue:lost-rob0t/zara#986
+  - ref: issue-987
+    kind: issue
+    number: 987
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:41:34Z'
+    source: github-issue:lost-rob0t/zara#987
+  - ref: issue-988
+    kind: issue
+    number: 988
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T07:03:06Z'
+    source: github-issue:lost-rob0t/zara#988
+  - ref: issue-989
+    kind: issue
+    number: 989
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T06:45:15Z'
+    source: github-issue:lost-rob0t/zara#989
+  - ref: issue-996
+    kind: issue
+    number: 996
+    state: open
+    severity: normal
+    readiness: ready
+    ci: not_applicable
+    review: not_applicable
+    updated_at: '2026-09-17T07:04:54Z'
+    source: github-issue:lost-rob0t/zara#996
   - ref: issue-998
     kind: issue
     number: 998
@@ -8090,7 +8250,7 @@ projects:
     readiness: ready
     ci: not_applicable
     review: not_applicable
-    updated_at: '2026-11-26T21:17:18Z'
+    updated_at: '2026-12-02T02:45:18Z'
     source: github-issue:lost-rob0t/zara#1536
   - ref: issue-1540
     kind: issue
@@ -8110,7 +8270,7 @@ projects:
     readiness: ready
     ci: not_applicable
     review: not_applicable
-    updated_at: '2026-11-28T05:01:05Z'
+    updated_at: '2026-12-02T02:45:13Z'
     source: github-issue:lost-rob0t/zara#1542
   - ref: issue-1543
     kind: issue
@@ -8122,179 +8282,3 @@ projects:
     review: not_applicable
     updated_at: '2026-11-28T03:46:38Z'
     source: github-issue:lost-rob0t/zara#1543
-  - ref: pr-1400
-    kind: pr
-    number: 1400
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: unknown
-    head_sha: 30a09c835c28b5a898ac64e8e8889db04a5b6e3b
-    updated_at: '2026-09-25T10:58:45Z'
-    source: github-pr:lost-rob0t/zara#1400
-  - ref: pr-1416
-    kind: pr
-    number: 1416
-    state: open
-    severity: normal
-    readiness: ready
-    ci: failure
-    review: unknown
-    head_sha: 8d14f57059f99771c6005b0fe672ecd9e785b12e
-    updated_at: '2026-09-23T18:59:01Z'
-    source: github-pr:lost-rob0t/zara#1416
-  - ref: pr-1429
-    kind: pr
-    number: 1429
-    state: open
-    severity: normal
-    readiness: ready
-    ci: failure
-    review: unknown
-    head_sha: 047a7511774fad75b98f75c0f921df0a53170eee
-    updated_at: '2026-09-23T16:45:21Z'
-    source: github-pr:lost-rob0t/zara#1429
-  - ref: pr-1509
-    kind: pr
-    number: 1509
-    state: open
-    severity: normal
-    readiness: ready
-    ci: failure
-    review: unknown
-    head_sha: 9fb60afa07ce299869c32ee13c2e9c8aa5493162
-    updated_at: '2026-11-28T05:00:49Z'
-    source: github-pr:lost-rob0t/zara#1509
-  - ref: pr-1515
-    kind: pr
-    number: 1515
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: unknown
-    head_sha: 27be64a11862bff664c786ccb3cbbcfac92dffcc
-    updated_at: '2026-10-17T22:59:06Z'
-    source: github-pr:lost-rob0t/zara#1515
-  - ref: pr-1516
-    kind: pr
-    number: 1516
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: unknown
-    head_sha: de441242dceb69d8007da157639e76e15e60a4aa
-    updated_at: '2026-10-17T23:34:35Z'
-    source: github-pr:lost-rob0t/zara#1516
-  - ref: pr-1517
-    kind: pr
-    number: 1517
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: unknown
-    head_sha: 86220c96ebaac389cb57e1618663da0fe806e8e4
-    updated_at: '2026-10-17T23:49:19Z'
-    source: github-pr:lost-rob0t/zara#1517
-  - ref: pr-1518
-    kind: pr
-    number: 1518
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: unknown
-    head_sha: 27684ff7a7de6471d3dad4ae0ef2d3bb6764456f
-    updated_at: '2026-10-18T00:38:17Z'
-    source: github-pr:lost-rob0t/zara#1518
-  - ref: pr-1519
-    kind: pr
-    number: 1519
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: unknown
-    head_sha: 8b6bc13a386223201e305d517ac4008f3da23a17
-    updated_at: '2026-10-18T01:41:31Z'
-    source: github-pr:lost-rob0t/zara#1519
-  - ref: pr-1533
-    kind: pr
-    number: 1533
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: blocked
-    head_sha: cdbc36333fb89edad61a250bb74f9f2aefea6806
-    updated_at: '2026-11-17T22:22:57Z'
-    source: github-pr:lost-rob0t/zara#1533
-  - ref: pr-1534
-    kind: pr
-    number: 1534
-    state: open
-    severity: normal
-    readiness: ready
-    ci: failure
-    review: unknown
-    head_sha: 85521a7c31f557dc8af06592e3b3f9d4839d1fca
-    updated_at: '2026-11-26T08:06:39Z'
-    source: github-pr:lost-rob0t/zara#1534
-  - ref: pr-1535
-    kind: pr
-    number: 1535
-    state: open
-    severity: normal
-    readiness: ready
-    ci: failure
-    review: blocked
-    head_sha: e2aa951bd21f8bfe65832a44df3aff528f570fe0
-    updated_at: '2026-11-26T08:25:45Z'
-    source: github-pr:lost-rob0t/zara#1535
-  - ref: pr-1537
-    kind: pr
-    number: 1537
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: blocked
-    head_sha: cc554f13f646605a00ef42887e82070da749add5
-    updated_at: '2026-11-26T21:56:02Z'
-    source: github-pr:lost-rob0t/zara#1537
-  - ref: pr-1541
-    kind: pr
-    number: 1541
-    state: open
-    severity: normal
-    readiness: ready
-    ci: failure
-    review: unknown
-    head_sha: 7b53ab5cd24f28f08e7426a26c3e1de101ec38cd
-    updated_at: '2026-11-28T02:49:19Z'
-    source: github-pr:lost-rob0t/zara#1541
-  - ref: pr-1546
-    kind: pr
-    number: 1546
-    state: open
-    severity: normal
-    readiness: ready
-    ci: pending
-    review: blocked
-    head_sha: 365382f6273a0e4dd2357c8070e2c8848a9d14f3
-    updated_at: '2026-11-28T05:05:43Z'
-    source: github-pr:lost-rob0t/zara#1546
-  - ref: pr-1548
-    kind: pr
-    number: 1548
-    state: open
-    severity: normal
-    readiness: ready
-    ci: failure
-    review: blocked
-    head_sha: 96513c2892e982e1f7df574365bf5ad7b1fc3126
-    updated_at: '2026-11-30T04:34:27Z'
-    source: github-pr:lost-rob0t/zara#1548

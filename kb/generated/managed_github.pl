@@ -3,9 +3,9 @@
 :- module(kb_generated_managed_github, [managed_observed_by/1, managed_observed_at/1, github_snapshot/4, github_work/2, github_work_kind/3, github_work_state/3, github_work_severity/3, github_work_readiness/3, github_work_ci/3, github_work_review/3, github_work_head_sha/3, github_work_updated_at/3, github_work_source/3]).
 
 managed_observed_by(task_steward_github).
-managed_observed_at('2026-12-01T16:33:50+00:00').
+managed_observed_at('2026-12-02T14:05:14+00:00').
 
-github_snapshot(chatgpt_books_book1, 'lost-rob0t/chatgpt-books', fresh, '2026-12-01T16:33:50+00:00').
+github_snapshot(chatgpt_books_book1, 'lost-rob0t/chatgpt-books', fresh, '2026-12-02T14:05:14+00:00').
 github_work(chatgpt_books_book1, issue_5).
 github_work_kind(chatgpt_books_book1, issue_5, issue).
 github_work_state(chatgpt_books_book1, issue_5, open).
@@ -526,8 +526,8 @@ github_work_head_sha(chatgpt_books_book1, pr_162, '924a582b391f66bef96d712540605
 github_work_updated_at(chatgpt_books_book1, pr_162, '2026-11-03T05:36:31+00:00').
 github_work_source(chatgpt_books_book1, pr_162, 'github-pr:lost-rob0t/chatgpt-books#162').
 
-github_snapshot(hackmode, 'nsaspy/hackmode', unavailable, '2026-12-01T16:33:50+00:00').
-github_snapshot(hourly_auto_dig, 'lost-rob0t/starintel-gpt-auto-dig', partial, '2026-12-01T16:33:50+00:00').
+github_snapshot(hackmode, 'nsaspy/hackmode', unavailable, '2026-12-02T14:05:14+00:00').
+github_snapshot(hourly_auto_dig, 'lost-rob0t/starintel-gpt-auto-dig', partial, '2026-12-02T14:05:14+00:00').
 github_work(hourly_auto_dig, issue_2111).
 github_work_kind(hourly_auto_dig, issue_2111, issue).
 github_work_state(hourly_auto_dig, issue_2111, open).
@@ -3100,7 +3100,7 @@ github_work_head_sha(hourly_auto_dig, pr_2754, 'b1aa2148b3cd61adb3a042532ad43b5c
 github_work_updated_at(hourly_auto_dig, pr_2754, '2026-10-25T21:13:17+00:00').
 github_work_source(hourly_auto_dig, pr_2754, 'github-pr:lost-rob0t/starintel-gpt-auto-dig#2754').
 
-github_snapshot(local_recall, 'lost-rob0t/local-recall', fresh, '2026-12-01T16:33:50+00:00').
+github_snapshot(local_recall, 'lost-rob0t/local-recall', fresh, '2026-12-02T14:05:14+00:00').
 github_work(local_recall, issue_35).
 github_work_kind(local_recall, issue_35, issue).
 github_work_state(local_recall, issue_35, open).
@@ -3131,11 +3131,11 @@ github_work_review(local_recall, issue_41, not_applicable).
 github_work_updated_at(local_recall, issue_41, '2026-07-18T00:06:50+00:00').
 github_work_source(local_recall, issue_41, 'github-issue:lost-rob0t/local-recall#41').
 
-github_snapshot(prolog_rlm, 'nsaspy/prolog-rlm', unavailable, '2026-12-01T16:33:50+00:00').
-github_snapshot(skills, 'nsaspy/skills', unavailable, '2026-12-01T16:33:50+00:00').
-github_snapshot(starintel_discord_reports, 'lost-rob0t/starintel-discord-reporting', unavailable, '2026-12-01T16:33:50+00:00').
-github_snapshot(starintel_infra, 'starintel-labs/starintel-infra', unavailable, '2026-12-01T16:33:50+00:00').
-github_snapshot(starintel_server, 'lost-rob0t/starintel-server', fresh, '2026-12-01T16:33:50+00:00').
+github_snapshot(prolog_rlm, 'nsaspy/prolog-rlm', unavailable, '2026-12-02T14:05:14+00:00').
+github_snapshot(skills, 'nsaspy/skills', unavailable, '2026-12-02T14:05:14+00:00').
+github_snapshot(starintel_discord_reports, 'lost-rob0t/starintel-discord-reporting', unavailable, '2026-12-02T14:05:14+00:00').
+github_snapshot(starintel_infra, 'starintel-labs/starintel-infra', unavailable, '2026-12-02T14:05:14+00:00').
+github_snapshot(starintel_server, 'lost-rob0t/starintel-server', fresh, '2026-12-02T14:05:14+00:00').
 github_work(starintel_server, issue_9).
 github_work_kind(starintel_server, issue_9, issue).
 github_work_state(starintel_server, issue_9, open).
@@ -5679,8 +5679,168 @@ github_work_head_sha(starintel_server, pr_416, 'e2d786b54e85fead38b84a6639959811
 github_work_updated_at(starintel_server, pr_416, '2026-11-13T03:56:43+00:00').
 github_work_source(starintel_server, pr_416, 'github-pr:lost-rob0t/starintel-server#416').
 
-github_snapshot(symbolics, 'nsaspy/a0-symbolics', unavailable, '2026-12-01T16:33:50+00:00').
-github_snapshot(zara, 'lost-rob0t/zara', partial, '2026-12-01T16:33:50+00:00').
+github_snapshot(symbolics, 'nsaspy/a0-symbolics', unavailable, '2026-12-02T14:05:14+00:00').
+github_snapshot(zara, 'lost-rob0t/zara', partial, '2026-12-02T14:05:14+00:00').
+github_work(zara, issue_968).
+github_work_kind(zara, issue_968, issue).
+github_work_state(zara, issue_968, open).
+github_work_severity(zara, issue_968, normal).
+github_work_readiness(zara, issue_968, ready).
+github_work_ci(zara, issue_968, not_applicable).
+github_work_review(zara, issue_968, not_applicable).
+github_work_updated_at(zara, issue_968, '2026-09-17T15:04:51+00:00').
+github_work_source(zara, issue_968, 'github-issue:lost-rob0t/zara#968').
+
+github_work(zara, issue_969).
+github_work_kind(zara, issue_969, issue).
+github_work_state(zara, issue_969, open).
+github_work_severity(zara, issue_969, normal).
+github_work_readiness(zara, issue_969, ready).
+github_work_ci(zara, issue_969, not_applicable).
+github_work_review(zara, issue_969, not_applicable).
+github_work_updated_at(zara, issue_969, '2026-09-17T15:05:02+00:00').
+github_work_source(zara, issue_969, 'github-issue:lost-rob0t/zara#969').
+
+github_work(zara, issue_970).
+github_work_kind(zara, issue_970, issue).
+github_work_state(zara, issue_970, open).
+github_work_severity(zara, issue_970, normal).
+github_work_readiness(zara, issue_970, ready).
+github_work_ci(zara, issue_970, not_applicable).
+github_work_review(zara, issue_970, not_applicable).
+github_work_updated_at(zara, issue_970, '2026-09-17T06:00:04+00:00').
+github_work_source(zara, issue_970, 'github-issue:lost-rob0t/zara#970').
+
+github_work(zara, issue_973).
+github_work_kind(zara, issue_973, issue).
+github_work_state(zara, issue_973, open).
+github_work_severity(zara, issue_973, normal).
+github_work_readiness(zara, issue_973, ready).
+github_work_ci(zara, issue_973, not_applicable).
+github_work_review(zara, issue_973, not_applicable).
+github_work_updated_at(zara, issue_973, '2026-09-17T06:08:43+00:00').
+github_work_source(zara, issue_973, 'github-issue:lost-rob0t/zara#973').
+
+github_work(zara, issue_974).
+github_work_kind(zara, issue_974, issue).
+github_work_state(zara, issue_974, open).
+github_work_severity(zara, issue_974, normal).
+github_work_readiness(zara, issue_974, ready).
+github_work_ci(zara, issue_974, not_applicable).
+github_work_review(zara, issue_974, not_applicable).
+github_work_updated_at(zara, issue_974, '2026-09-17T07:04:26+00:00').
+github_work_source(zara, issue_974, 'github-issue:lost-rob0t/zara#974').
+
+github_work(zara, issue_975).
+github_work_kind(zara, issue_975, issue).
+github_work_state(zara, issue_975, open).
+github_work_severity(zara, issue_975, normal).
+github_work_readiness(zara, issue_975, ready).
+github_work_ci(zara, issue_975, not_applicable).
+github_work_review(zara, issue_975, not_applicable).
+github_work_updated_at(zara, issue_975, '2026-09-17T06:10:55+00:00').
+github_work_source(zara, issue_975, 'github-issue:lost-rob0t/zara#975').
+
+github_work(zara, issue_979).
+github_work_kind(zara, issue_979, issue).
+github_work_state(zara, issue_979, open).
+github_work_severity(zara, issue_979, normal).
+github_work_readiness(zara, issue_979, ready).
+github_work_ci(zara, issue_979, not_applicable).
+github_work_review(zara, issue_979, not_applicable).
+github_work_updated_at(zara, issue_979, '2026-09-17T06:22:02+00:00').
+github_work_source(zara, issue_979, 'github-issue:lost-rob0t/zara#979').
+
+github_work(zara, issue_980).
+github_work_kind(zara, issue_980, issue).
+github_work_state(zara, issue_980, open).
+github_work_severity(zara, issue_980, normal).
+github_work_readiness(zara, issue_980, ready).
+github_work_ci(zara, issue_980, not_applicable).
+github_work_review(zara, issue_980, not_applicable).
+github_work_updated_at(zara, issue_980, '2026-09-17T06:24:26+00:00').
+github_work_source(zara, issue_980, 'github-issue:lost-rob0t/zara#980').
+
+github_work(zara, issue_981).
+github_work_kind(zara, issue_981, issue).
+github_work_state(zara, issue_981, open).
+github_work_severity(zara, issue_981, normal).
+github_work_readiness(zara, issue_981, ready).
+github_work_ci(zara, issue_981, not_applicable).
+github_work_review(zara, issue_981, not_applicable).
+github_work_updated_at(zara, issue_981, '2026-09-17T06:25:46+00:00').
+github_work_source(zara, issue_981, 'github-issue:lost-rob0t/zara#981').
+
+github_work(zara, issue_984).
+github_work_kind(zara, issue_984, issue).
+github_work_state(zara, issue_984, open).
+github_work_severity(zara, issue_984, normal).
+github_work_readiness(zara, issue_984, ready).
+github_work_ci(zara, issue_984, not_applicable).
+github_work_review(zara, issue_984, not_applicable).
+github_work_updated_at(zara, issue_984, '2026-09-17T06:31:59+00:00').
+github_work_source(zara, issue_984, 'github-issue:lost-rob0t/zara#984').
+
+github_work(zara, issue_985).
+github_work_kind(zara, issue_985, issue).
+github_work_state(zara, issue_985, open).
+github_work_severity(zara, issue_985, normal).
+github_work_readiness(zara, issue_985, ready).
+github_work_ci(zara, issue_985, not_applicable).
+github_work_review(zara, issue_985, not_applicable).
+github_work_updated_at(zara, issue_985, '2026-09-17T07:12:05+00:00').
+github_work_source(zara, issue_985, 'github-issue:lost-rob0t/zara#985').
+
+github_work(zara, issue_986).
+github_work_kind(zara, issue_986, issue).
+github_work_state(zara, issue_986, open).
+github_work_severity(zara, issue_986, normal).
+github_work_readiness(zara, issue_986, ready).
+github_work_ci(zara, issue_986, not_applicable).
+github_work_review(zara, issue_986, not_applicable).
+github_work_updated_at(zara, issue_986, '2026-09-20T21:43:28+00:00').
+github_work_source(zara, issue_986, 'github-issue:lost-rob0t/zara#986').
+
+github_work(zara, issue_987).
+github_work_kind(zara, issue_987, issue).
+github_work_state(zara, issue_987, open).
+github_work_severity(zara, issue_987, normal).
+github_work_readiness(zara, issue_987, ready).
+github_work_ci(zara, issue_987, not_applicable).
+github_work_review(zara, issue_987, not_applicable).
+github_work_updated_at(zara, issue_987, '2026-09-17T06:41:34+00:00').
+github_work_source(zara, issue_987, 'github-issue:lost-rob0t/zara#987').
+
+github_work(zara, issue_988).
+github_work_kind(zara, issue_988, issue).
+github_work_state(zara, issue_988, open).
+github_work_severity(zara, issue_988, normal).
+github_work_readiness(zara, issue_988, ready).
+github_work_ci(zara, issue_988, not_applicable).
+github_work_review(zara, issue_988, not_applicable).
+github_work_updated_at(zara, issue_988, '2026-09-17T07:03:06+00:00').
+github_work_source(zara, issue_988, 'github-issue:lost-rob0t/zara#988').
+
+github_work(zara, issue_989).
+github_work_kind(zara, issue_989, issue).
+github_work_state(zara, issue_989, open).
+github_work_severity(zara, issue_989, normal).
+github_work_readiness(zara, issue_989, ready).
+github_work_ci(zara, issue_989, not_applicable).
+github_work_review(zara, issue_989, not_applicable).
+github_work_updated_at(zara, issue_989, '2026-09-17T06:45:15+00:00').
+github_work_source(zara, issue_989, 'github-issue:lost-rob0t/zara#989').
+
+github_work(zara, issue_996).
+github_work_kind(zara, issue_996, issue).
+github_work_state(zara, issue_996, open).
+github_work_severity(zara, issue_996, normal).
+github_work_readiness(zara, issue_996, ready).
+github_work_ci(zara, issue_996, not_applicable).
+github_work_review(zara, issue_996, not_applicable).
+github_work_updated_at(zara, issue_996, '2026-09-17T07:04:54+00:00').
+github_work_source(zara, issue_996, 'github-issue:lost-rob0t/zara#996').
+
 github_work(zara, issue_998).
 github_work_kind(zara, issue_998, issue).
 github_work_state(zara, issue_998, open).
@@ -8048,7 +8208,7 @@ github_work_severity(zara, issue_1536, normal).
 github_work_readiness(zara, issue_1536, ready).
 github_work_ci(zara, issue_1536, not_applicable).
 github_work_review(zara, issue_1536, not_applicable).
-github_work_updated_at(zara, issue_1536, '2026-11-26T21:17:18+00:00').
+github_work_updated_at(zara, issue_1536, '2026-12-02T02:45:18+00:00').
 github_work_source(zara, issue_1536, 'github-issue:lost-rob0t/zara#1536').
 
 github_work(zara, issue_1540).
@@ -8068,7 +8228,7 @@ github_work_severity(zara, issue_1542, normal).
 github_work_readiness(zara, issue_1542, ready).
 github_work_ci(zara, issue_1542, not_applicable).
 github_work_review(zara, issue_1542, not_applicable).
-github_work_updated_at(zara, issue_1542, '2026-11-28T05:01:05+00:00').
+github_work_updated_at(zara, issue_1542, '2026-12-02T02:45:13+00:00').
 github_work_source(zara, issue_1542, 'github-issue:lost-rob0t/zara#1542').
 
 github_work(zara, issue_1543).
@@ -8080,179 +8240,3 @@ github_work_ci(zara, issue_1543, not_applicable).
 github_work_review(zara, issue_1543, not_applicable).
 github_work_updated_at(zara, issue_1543, '2026-11-28T03:46:38+00:00').
 github_work_source(zara, issue_1543, 'github-issue:lost-rob0t/zara#1543').
-
-github_work(zara, pr_1400).
-github_work_kind(zara, pr_1400, pr).
-github_work_state(zara, pr_1400, open).
-github_work_severity(zara, pr_1400, normal).
-github_work_readiness(zara, pr_1400, ready).
-github_work_ci(zara, pr_1400, pending).
-github_work_review(zara, pr_1400, unknown).
-github_work_head_sha(zara, pr_1400, '30a09c835c28b5a898ac64e8e8889db04a5b6e3b').
-github_work_updated_at(zara, pr_1400, '2026-09-25T10:58:45+00:00').
-github_work_source(zara, pr_1400, 'github-pr:lost-rob0t/zara#1400').
-
-github_work(zara, pr_1416).
-github_work_kind(zara, pr_1416, pr).
-github_work_state(zara, pr_1416, open).
-github_work_severity(zara, pr_1416, normal).
-github_work_readiness(zara, pr_1416, ready).
-github_work_ci(zara, pr_1416, failure).
-github_work_review(zara, pr_1416, unknown).
-github_work_head_sha(zara, pr_1416, '8d14f57059f99771c6005b0fe672ecd9e785b12e').
-github_work_updated_at(zara, pr_1416, '2026-09-23T18:59:01+00:00').
-github_work_source(zara, pr_1416, 'github-pr:lost-rob0t/zara#1416').
-
-github_work(zara, pr_1429).
-github_work_kind(zara, pr_1429, pr).
-github_work_state(zara, pr_1429, open).
-github_work_severity(zara, pr_1429, normal).
-github_work_readiness(zara, pr_1429, ready).
-github_work_ci(zara, pr_1429, failure).
-github_work_review(zara, pr_1429, unknown).
-github_work_head_sha(zara, pr_1429, '047a7511774fad75b98f75c0f921df0a53170eee').
-github_work_updated_at(zara, pr_1429, '2026-09-23T16:45:21+00:00').
-github_work_source(zara, pr_1429, 'github-pr:lost-rob0t/zara#1429').
-
-github_work(zara, pr_1509).
-github_work_kind(zara, pr_1509, pr).
-github_work_state(zara, pr_1509, open).
-github_work_severity(zara, pr_1509, normal).
-github_work_readiness(zara, pr_1509, ready).
-github_work_ci(zara, pr_1509, failure).
-github_work_review(zara, pr_1509, unknown).
-github_work_head_sha(zara, pr_1509, '9fb60afa07ce299869c32ee13c2e9c8aa5493162').
-github_work_updated_at(zara, pr_1509, '2026-11-28T05:00:49+00:00').
-github_work_source(zara, pr_1509, 'github-pr:lost-rob0t/zara#1509').
-
-github_work(zara, pr_1515).
-github_work_kind(zara, pr_1515, pr).
-github_work_state(zara, pr_1515, open).
-github_work_severity(zara, pr_1515, normal).
-github_work_readiness(zara, pr_1515, ready).
-github_work_ci(zara, pr_1515, pending).
-github_work_review(zara, pr_1515, unknown).
-github_work_head_sha(zara, pr_1515, '27be64a11862bff664c786ccb3cbbcfac92dffcc').
-github_work_updated_at(zara, pr_1515, '2026-10-17T22:59:06+00:00').
-github_work_source(zara, pr_1515, 'github-pr:lost-rob0t/zara#1515').
-
-github_work(zara, pr_1516).
-github_work_kind(zara, pr_1516, pr).
-github_work_state(zara, pr_1516, open).
-github_work_severity(zara, pr_1516, normal).
-github_work_readiness(zara, pr_1516, ready).
-github_work_ci(zara, pr_1516, pending).
-github_work_review(zara, pr_1516, unknown).
-github_work_head_sha(zara, pr_1516, 'de441242dceb69d8007da157639e76e15e60a4aa').
-github_work_updated_at(zara, pr_1516, '2026-10-17T23:34:35+00:00').
-github_work_source(zara, pr_1516, 'github-pr:lost-rob0t/zara#1516').
-
-github_work(zara, pr_1517).
-github_work_kind(zara, pr_1517, pr).
-github_work_state(zara, pr_1517, open).
-github_work_severity(zara, pr_1517, normal).
-github_work_readiness(zara, pr_1517, ready).
-github_work_ci(zara, pr_1517, pending).
-github_work_review(zara, pr_1517, unknown).
-github_work_head_sha(zara, pr_1517, '86220c96ebaac389cb57e1618663da0fe806e8e4').
-github_work_updated_at(zara, pr_1517, '2026-10-17T23:49:19+00:00').
-github_work_source(zara, pr_1517, 'github-pr:lost-rob0t/zara#1517').
-
-github_work(zara, pr_1518).
-github_work_kind(zara, pr_1518, pr).
-github_work_state(zara, pr_1518, open).
-github_work_severity(zara, pr_1518, normal).
-github_work_readiness(zara, pr_1518, ready).
-github_work_ci(zara, pr_1518, pending).
-github_work_review(zara, pr_1518, unknown).
-github_work_head_sha(zara, pr_1518, '27684ff7a7de6471d3dad4ae0ef2d3bb6764456f').
-github_work_updated_at(zara, pr_1518, '2026-10-18T00:38:17+00:00').
-github_work_source(zara, pr_1518, 'github-pr:lost-rob0t/zara#1518').
-
-github_work(zara, pr_1519).
-github_work_kind(zara, pr_1519, pr).
-github_work_state(zara, pr_1519, open).
-github_work_severity(zara, pr_1519, normal).
-github_work_readiness(zara, pr_1519, ready).
-github_work_ci(zara, pr_1519, pending).
-github_work_review(zara, pr_1519, unknown).
-github_work_head_sha(zara, pr_1519, '8b6bc13a386223201e305d517ac4008f3da23a17').
-github_work_updated_at(zara, pr_1519, '2026-10-18T01:41:31+00:00').
-github_work_source(zara, pr_1519, 'github-pr:lost-rob0t/zara#1519').
-
-github_work(zara, pr_1533).
-github_work_kind(zara, pr_1533, pr).
-github_work_state(zara, pr_1533, open).
-github_work_severity(zara, pr_1533, normal).
-github_work_readiness(zara, pr_1533, ready).
-github_work_ci(zara, pr_1533, pending).
-github_work_review(zara, pr_1533, blocked).
-github_work_head_sha(zara, pr_1533, 'cdbc36333fb89edad61a250bb74f9f2aefea6806').
-github_work_updated_at(zara, pr_1533, '2026-11-17T22:22:57+00:00').
-github_work_source(zara, pr_1533, 'github-pr:lost-rob0t/zara#1533').
-
-github_work(zara, pr_1534).
-github_work_kind(zara, pr_1534, pr).
-github_work_state(zara, pr_1534, open).
-github_work_severity(zara, pr_1534, normal).
-github_work_readiness(zara, pr_1534, ready).
-github_work_ci(zara, pr_1534, failure).
-github_work_review(zara, pr_1534, unknown).
-github_work_head_sha(zara, pr_1534, '85521a7c31f557dc8af06592e3b3f9d4839d1fca').
-github_work_updated_at(zara, pr_1534, '2026-11-26T08:06:39+00:00').
-github_work_source(zara, pr_1534, 'github-pr:lost-rob0t/zara#1534').
-
-github_work(zara, pr_1535).
-github_work_kind(zara, pr_1535, pr).
-github_work_state(zara, pr_1535, open).
-github_work_severity(zara, pr_1535, normal).
-github_work_readiness(zara, pr_1535, ready).
-github_work_ci(zara, pr_1535, failure).
-github_work_review(zara, pr_1535, blocked).
-github_work_head_sha(zara, pr_1535, 'e2aa951bd21f8bfe65832a44df3aff528f570fe0').
-github_work_updated_at(zara, pr_1535, '2026-11-26T08:25:45+00:00').
-github_work_source(zara, pr_1535, 'github-pr:lost-rob0t/zara#1535').
-
-github_work(zara, pr_1537).
-github_work_kind(zara, pr_1537, pr).
-github_work_state(zara, pr_1537, open).
-github_work_severity(zara, pr_1537, normal).
-github_work_readiness(zara, pr_1537, ready).
-github_work_ci(zara, pr_1537, pending).
-github_work_review(zara, pr_1537, blocked).
-github_work_head_sha(zara, pr_1537, 'cc554f13f646605a00ef42887e82070da749add5').
-github_work_updated_at(zara, pr_1537, '2026-11-26T21:56:02+00:00').
-github_work_source(zara, pr_1537, 'github-pr:lost-rob0t/zara#1537').
-
-github_work(zara, pr_1541).
-github_work_kind(zara, pr_1541, pr).
-github_work_state(zara, pr_1541, open).
-github_work_severity(zara, pr_1541, normal).
-github_work_readiness(zara, pr_1541, ready).
-github_work_ci(zara, pr_1541, failure).
-github_work_review(zara, pr_1541, unknown).
-github_work_head_sha(zara, pr_1541, '7b53ab5cd24f28f08e7426a26c3e1de101ec38cd').
-github_work_updated_at(zara, pr_1541, '2026-11-28T02:49:19+00:00').
-github_work_source(zara, pr_1541, 'github-pr:lost-rob0t/zara#1541').
-
-github_work(zara, pr_1546).
-github_work_kind(zara, pr_1546, pr).
-github_work_state(zara, pr_1546, open).
-github_work_severity(zara, pr_1546, normal).
-github_work_readiness(zara, pr_1546, ready).
-github_work_ci(zara, pr_1546, pending).
-github_work_review(zara, pr_1546, blocked).
-github_work_head_sha(zara, pr_1546, '365382f6273a0e4dd2357c8070e2c8848a9d14f3').
-github_work_updated_at(zara, pr_1546, '2026-11-28T05:05:43+00:00').
-github_work_source(zara, pr_1546, 'github-pr:lost-rob0t/zara#1546').
-
-github_work(zara, pr_1548).
-github_work_kind(zara, pr_1548, pr).
-github_work_state(zara, pr_1548, open).
-github_work_severity(zara, pr_1548, normal).
-github_work_readiness(zara, pr_1548, ready).
-github_work_ci(zara, pr_1548, failure).
-github_work_review(zara, pr_1548, blocked).
-github_work_head_sha(zara, pr_1548, '96513c2892e982e1f7df574365bf5ad7b1fc3126').
-github_work_updated_at(zara, pr_1548, '2026-11-30T04:34:27+00:00').
-github_work_source(zara, pr_1548, 'github-pr:lost-rob0t/zara#1548').
